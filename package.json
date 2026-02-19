@@ -1,0 +1,19 @@
+{
+  "name": "mcp-norwegian-companies",
+  "version": "0.1.0",
+  "description": "MCP server for Norwegian company registry (Brønnøysundregistrene / Enhetsregisteret)",
+  "main": "src/index.js",
+  "type": "module",
+  "bin": {
+    "mcp-norwegian-companies": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.6.1"
+  },
+  "keywords": ["mcp", "norway", "norwegian", "companies", "brønnøysund", "enhetsregisteret", "nordic"],
+  "author": "robobobby",
+  "license": "MIT"
+}
